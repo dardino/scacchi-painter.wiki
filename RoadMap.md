@@ -10,11 +10,11 @@ Scacchi Painter 3.0 Roadmap
 ### Version 3.0.1 (december 2017)
 
 * [ ] Move generations
-  * [-] Pawn
+  * [ ] Pawn
     * [X] Standard moves
     * [X] Standard captures
     * [ ] en-passant
-  * [-] King
+  * [ ] King
     * [X] Standard moves
     * [X] Standard captures
     * [ ] Castling
