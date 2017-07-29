@@ -25,3 +25,5 @@ per la bitboard viene utilizzato lo schema seguente:
     |  A |  B |  C |  D |  E |  F |  G |  H |
     +----+----+----+----+----+----+----+----+
 ```
+
+[RoadMap](RoadMap)
