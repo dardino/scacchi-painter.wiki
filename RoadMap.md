@@ -19,8 +19,9 @@ Scacchi Painter 3.0 Roadmap
     * [X] Standard captures
     * [ ] Castling
   * [ ] Rock
-  * [ ] Bishop
+  * [X] Bishop
   * [ ] Horse
   * [ ] Queen
+  * [ ] Promotions
 * [X] API - Board structure
 * [X] API - Import board from FEN
