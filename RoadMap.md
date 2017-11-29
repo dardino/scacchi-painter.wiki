@@ -18,7 +18,7 @@ Scacchi Painter 3.0 Roadmap
     * [X] Standard moves
     * [X] Standard captures
     * [ ] Castling
-  * [ ] Rock
+  * [X] Rock
   * [X] Bishop
   * [ ] Horse
   * [ ] Queen
