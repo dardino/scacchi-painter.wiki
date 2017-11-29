@@ -7,7 +7,7 @@ Scacchi Painter 3.0 Roadmap
 * [ ] Solving problems with `help-mate` stipulation
 * [ ] Load and display positions from `*.sp2` file
 
-### Version 3.0.1 (december 2017)
+### Version 3.0.1 (january 2018)
 
 * [ ] Move generations
   * [ ] Pawn
