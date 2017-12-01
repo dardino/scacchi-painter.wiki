@@ -1,4 +1,4 @@
-Scacchi Painter 3.0 Roadmap
+Scacchi Painter Universal Roadmap
 ===========================
 
 ### Version 0.0.2
