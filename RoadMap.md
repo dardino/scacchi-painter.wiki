@@ -1,5 +1,5 @@
-Scacchi Painter Universal Roadmap
-===========================
+Scacchi Painter Universal - Roadmap
+===================================
 
 ### Version 0.0.2
 
