@@ -21,7 +21,7 @@ Scacchi Painter Universal - Roadmap
   * [X] Rock
   * [X] Bishop
   * [ ] Horse
-  * [ ] Queen
+  * [X] Queen
   * [ ] Promotions
 * [X] API - Board structure
 * [X] API - Import board from FEN
