@@ -14,6 +14,7 @@ Scacchi Painter Universal - Roadmap
     * [X] Standard moves
     * [X] Standard captures
     * [ ] en-passant
+    * [ ] promotions
   * [ ] King
     * [X] Standard moves
     * [X] Standard captures
@@ -22,6 +23,5 @@ Scacchi Painter Universal - Roadmap
   * [X] Bishop
   * [X] Horse
   * [X] Queen
-  * [ ] Promotions
 * [X] API - Board structure
 * [X] API - Import board from FEN
