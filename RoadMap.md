@@ -20,7 +20,7 @@ Scacchi Painter Universal - Roadmap
     * [ ] Castling
   * [X] Rock
   * [X] Bishop
-  * [ ] Horse
+  * [X] Horse
   * [X] Queen
   * [ ] Promotions
 * [X] API - Board structure
