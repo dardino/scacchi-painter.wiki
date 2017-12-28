@@ -15,10 +15,10 @@ Scacchi Painter Universal - Roadmap
     * [X] Standard captures
     * [ ] en-passant
     * [ ] promotions
-  * [ ] King
+  * [X] King
     * [X] Standard moves
     * [X] Standard captures
-    * [ ] Castling
+    * [X] Castling
   * [X] Rock
   * [X] Bishop
   * [X] Horse
