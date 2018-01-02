@@ -1,6 +1,9 @@
 Scacchi Painter Universal - Roadmap
 ===================================
 
+### Version 0.0.3
+* [ ] Read only access to Online DB (http://www.yacpdb.org)
+
 ### Version 0.0.2
 
 * [ ] Solving problems with `direct-mate` stipulation
