@@ -27,6 +27,6 @@ Scacchi Painter Universal - Roadmap
   * [ ] Moves with change of piece type (like promotions)
   * [ ] Bitboard to List of Moves
   * [ ] Recursive Move generation
-  * [ ] Generation of bitboard utils
+  * [ ] Generation of useful bitboard on Move
 * [X] API - Board structure
 * [X] API - Import board from FEN
