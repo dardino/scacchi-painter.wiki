@@ -14,14 +14,16 @@ Scacchi Painter Universal - Roadmap
     * [X] Standard moves
     * [X] Standard captures
     * [ ] en-passant
-    * [ ] promotions
   * [X] King
     * [X] Standard moves
     * [X] Standard captures
-    * [X] Castling
+    * [X] Castling (king part)
   * [X] Rock
   * [X] Bishop
   * [X] Horse
   * [X] Queen
+  * [ ] BitBoard to List of Moves
+  * [ ] Multi-Moves (Castling rock move)
+  * [ ] Move with change of piece type (like promotions)
 * [X] API - Board structure
 * [X] API - Import board from FEN
