@@ -28,8 +28,8 @@ Scacchi Painter Universal - Roadmap
     * [X] Queen
   * [ ] Multi-Moves (Castling rock move)
   * [ ] Moves with change of piece type (like promotions)
-  * [ ] Bitboard to List of Moves
+  * [X] Bitboard to List of Moves
   * [ ] Recursive Move generation
-  * [ ] Generation of useful bitboard on Move
+  * [X] Generation of useful bitboard on Move
 * [X] API - Board structure
 * [X] API - Import board from FEN
