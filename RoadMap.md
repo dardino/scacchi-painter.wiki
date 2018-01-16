@@ -10,7 +10,7 @@ Scacchi Painter Universal - Roadmap
 * [ ] Solving problems with `help-mate` stipulation
 * [ ] Load and display positions from `*.sp2` file
 
-### Version 0.0.1 (january 2018)
+### Version 0.0.1 (February 2018)
 
 * [ ] Move generations
   * [ ] Single Piece move generation
