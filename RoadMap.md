@@ -13,11 +13,11 @@ Scacchi Painter Universal - Roadmap
 ### Version 0.0.1 (February 2018)
 
 * [ ] Move generations
-  * [ ] Single Piece move generation
-    * [ ] Pawn
+  * [X] Single Piece move generation
+    * [X] Pawn
       * [X] Standard moves
       * [X] Standard captures
-      * [ ] en-passant
+      * [X] en-passant
     * [X] King
       * [X] Standard moves
       * [X] Standard captures
@@ -26,10 +26,9 @@ Scacchi Painter Universal - Roadmap
     * [X] Bishop
     * [X] Horse
     * [X] Queen
-  * [ ] Multi-Moves (Castling rock move)
-  * [ ] Moves with change of piece type (like promotions)
   * [X] Bitboard to List of Moves
-  * [ ] Recursive Move generation
   * [X] Generation of useful bitboard on Move
+  * [ ] After-Moves (Multi piece moves, castling rock move, moves with change of piece type like promotions)
+  * [ ] Recursive Move generation
 * [X] API - Board structure
 * [X] API - Import board from FEN
