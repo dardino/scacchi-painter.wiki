@@ -11,8 +11,10 @@ Scacchi Painter Universal - Roadmap
 * [ ] Load and display positions from `*.sp2` file
 
 ### Version 0.0.1
-
-* [ ] Move generations
+* [ ] Problem Solver Prerequisites
+  * [X] Cancellable Solver Engine
+  * [ ] Move Depth management
+* [X] Move generations
   * [X] Single Piece move generation
     * [X] Pawn
       * [X] Standard moves
@@ -29,6 +31,6 @@ Scacchi Painter Universal - Roadmap
   * [X] Bitboard to List of Moves
   * [X] Generation of useful bitboard on Move
   * [X] After-Moves (Multi piece moves, castling rock move, moves with change of piece type like promotions)
-  * [ ] Parallel Move generation
+  * [X] Parallel Move generation
 * [X] API - Board structure
 * [X] API - Import board from FEN
