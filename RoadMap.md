@@ -11,9 +11,9 @@ Scacchi Painter Universal - Roadmap
 * [ ] Load and display positions from `*.sp2` file
 
 ### Version 0.0.1
-* [ ] Problem Solver Prerequisites
+* [X] Problem Solver Prerequisites
   * [X] Cancellable Solver Engine
-  * [ ] Move Depth management
+  * [X] Move Depth management
 * [X] Move generations
   * [X] Single Piece move generation
     * [X] Pawn
